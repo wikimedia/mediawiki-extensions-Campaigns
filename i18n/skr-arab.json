@@ -1,8 +1,11 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"campaigns-campaign-label": "مہم"
+	"campaigns-desc": "کھاتہ بݨاوݨ تے گھن ون٘ڄݨ آلی مہم پچھاݨیندے",
+	"campaigns-campaign-label": "مہم",
+	"campaigns-campaign-help": "کھاتہ بݨاوݨ تے گھن ون٘ڄݨ آلی مہم پچھاݨیندے۔"
 }
